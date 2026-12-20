@@ -1156,7 +1156,6 @@
   "Choose files": "Dateien wählen",
   "Choose GeoJSON, KML, KMZ or GPX files": "GeoJSON-, KML-, KMZ- oder GPX-Dateien wählen",
   "Choose Internet stations to play this pin.": "„Internetsender“ wählen, um diesen angehefteten Sender abzuspielen.",
-  "Chrome/Edge · WebUSB · one local tuner shared by FM and the Local ADS-B layer.": "Chrome/Edge · WebUSB · ein lokaler Tuner, den UKW und die Ebene „Lokales ADS-B“ gemeinsam nutzen.",
   "CINEMATIC": "FILMISCH",
   "Cities": "Städte",
   "CITIES": "STÄDTE",
@@ -5454,5 +5453,16 @@
   "{count} cells": {
     "one": "{count} Zelle",
     "other": "{count} Zellen"
-  }
+  },
+  "Local ATC paused: internet stations chosen": "Lokaler Flugfunk pausiert: Internetsender ausgewählt",
+  "Receiving ATC on {channel}": "Flugfunk auf Kanal {channel} wird empfangen",
+  "Local ATC stopped: internet radio started": "Lokaler ATC-Empfang beendet: Internetradio gestartet",
+  "Enter a valid ATC channel, such as 118.005.": "Gib einen gültigen ATC-Kanal ein, zum Beispiel 118.005.",
+  "receiver is in ATC mode": "Empfänger im ATC-Modus",
+  "ATC channel": "ATC-Kanal",
+  "Chrome/Edge · WebUSB · one local tuner for FM, ATC or ADS-B.": "Chrome/Edge · WebUSB · ein lokaler Empfänger für FM, ATC oder ADS-B.",
+  "Tower": "Flugplatzturm",
+  "Approach": "Anflugkontrolle",
+  "ATC channels": "Flugfunkkanäle",
+  "Nearby airport": "Flughafen in der Nähe"
 }

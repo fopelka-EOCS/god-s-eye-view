@@ -1242,7 +1242,6 @@
   "Choose files": "בחירת קבצים",
   "Choose GeoJSON, KML, KMZ or GPX files": "בחירת קבצי GeoJSON, KML, KMZ או GPX",
   "Choose Internet stations to play this pin.": "כדי להשמיע את התחנה המוצמדת, יש לבחור בתחנות אינטרנט.",
-  "Chrome/Edge · WebUSB · one local tuner shared by FM and the Local ADS-B layer.": "Chrome/Edge · WebUSB · מכוון מקומי אחד המשותף ל-FM ולשכבת ADS-B מקומי.",
   "CINEMATIC": "קולנועי",
   "Cities": "ערים",
   "CITIES": "ערים",
@@ -5634,5 +5633,16 @@
     "one": "{count} תא",
     "two": "{count} תאים",
     "other": "{count} תאים"
-  }
+  },
+  "Local ATC paused: internet stations chosen": "בקרת התעבורה האווירית המקומית הושהתה בעקבות בחירת תחנות אינטרנט",
+  "Receiving ATC on {channel}": "מתקבלת תעבורת בקרת טיסה בערוץ {channel}",
+  "Local ATC stopped: internet radio started": "קליטת ATC מקומית הופסקה עם הפעלת רדיו אינטרנט",
+  "Enter a valid ATC channel, such as 118.005.": "יש להזין ערוץ ATC תקין, למשל 118.005.",
+  "receiver is in ATC mode": "המקלט במצב ATC",
+  "ATC channel": "ערוץ ATC",
+  "Chrome/Edge · WebUSB · one local tuner for FM, ATC or ADS-B.": "Chrome/Edge · WebUSB · מקלט מקומי אחד ל־FM, ‏ATC או ADS-B.",
+  "Tower": "מגדל פיקוח",
+  "Approach": "בקרת גישה",
+  "ATC channels": "ערוצי בקרת טיסה",
+  "Nearby airport": "נמל תעופה סמוך"
 }

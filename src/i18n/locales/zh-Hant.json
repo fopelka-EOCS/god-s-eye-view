@@ -1070,7 +1070,6 @@
   "Choose files": "選擇文件",
   "Choose GeoJSON, KML, KMZ or GPX files": "選擇 GeoJSON、KML、KMZ 或 GPX 文件",
   "Choose Internet stations to play this pin.": "請將電臺來源切換為“網絡電臺”，以播放這個已固定的電臺。",
-  "Chrome/Edge · WebUSB · one local tuner shared by FM and the Local ADS-B layer.": "Chrome/Edge · WebUSB · 一個本地調諧器由 FM 與本地 ADS-B 圖層共享。",
   "CINEMATIC": "電影感",
   "Cities": "城市",
   "CITIES": "城市",
@@ -5105,10 +5104,10 @@
   "Kept from your last visit · Run again for a new route": "保留自上次訪問 · 重新運行以獲取新的路線",
   "Kept from your last visit · Run again for a new result": "保留自上次訪問 · 重新運行以獲取新的結果",
   "Yes, low": "是，低空",
-  "From {time} · {direction}": "{time} 起 · {direction}",
-  "From {time} · {direction}, low": "{time} 起 · {direction}，低空",
-  "Until {time} · {direction}": "至 {time} · {direction}",
-  "Until {time} · {direction}, low": "至 {time} · {direction}，低空",
+  "From {time} · {direction}": "{time}起 · {direction}",
+  "From {time} · {direction}, low": "{time}起 · {direction}，低空",
+  "Until {time} · {direction}": "至{time} · {direction}",
+  "Until {time} · {direction}, low": "至{time} · {direction}，低空",
   "{from}–{to}, low": "{from}–{to}，低空",
   "{from} – {to} UTC": "UTC {from}–{to}",
   "No news matches these filters in this time range": "此時間段內沒有符合這些篩選條件的新聞",
@@ -5271,13 +5270,19 @@
   "value unknown for {count} matching records, not counted": {
     "other": "{count} 條匹配記錄的值未知，未計入"
   },
-  "From {time} · {direction}": "{time}起 · {direction}",
-  "From {time} · {direction}, low": "{time}起 · {direction}，低空",
-  "Until {time} · {direction}": "至{time} · {direction}",
-  "Until {time} · {direction}, low": "至{time} · {direction}，低空",
-  "{from}–{to}, low": "{from}–{to}，低空",
   "No values high enough to show": "沒有足夠高的值可顯示",
   "{count} cells": {
     "other": "{count} 個網格單元"
-  }
+  },
+  "Local ATC paused: internet stations chosen": "已選擇網絡電臺，本地空管音頻已暫停",
+  "Receiving ATC on {channel}": "正在接收 {channel} 信道的空中交通管制通信",
+  "Local ATC stopped: internet radio started": "互聯網廣播已開始播放，本地 ATC 接收已停止",
+  "Enter a valid ATC channel, such as 118.005.": "請輸入有效的 ATC 信道，如 118.005。",
+  "receiver is in ATC mode": "接收器處於 ATC 模式",
+  "ATC channel": "ATC 信道",
+  "Chrome/Edge · WebUSB · one local tuner for FM, ATC or ADS-B.": "Chrome/Edge · WebUSB · 一個本地接收器可接收 FM、ATC 或 ADS-B。",
+  "Tower": "塔臺",
+  "Approach": "進近管制",
+  "ATC channels": "空中交通管制信道",
+  "Nearby airport": "附近機場"
 }
