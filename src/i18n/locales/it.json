@@ -5719,5 +5719,22 @@
   "Choose map files or pictures": "Scegli file di mappa o immagini",
   "Only PNG, JPEG and WebP pictures can be added.": "Si possono aggiungere solo immagini PNG, JPEG e WebP.",
   "That picture is too large: up to 16 megapixels and 8,192 pixels a side.": "L’immagine è troppo grande: al massimo 16 megapixel e 8.192 pixel per lato.",
-  "This run took longer than {minutes} minutes and was stopped. Try again, or run it on a smaller area.": "Questa esecuzione ha richiesto più di {minutes} minuti ed è stata interrotta. Riprova, oppure eseguila su un'area più piccola."
+  "This run took longer than {minutes} minutes and was stopped. Try again, or run it on a smaller area.": "Questa esecuzione ha richiesto più di {minutes} minuti ed è stata interrotta. Riprova, oppure eseguila su un'area più piccola.",
+  "Finding {place} on the map.": "Cerco {place} sulla mappa.",
+  "Finding those places.": "Cerco quei luoghi.",
+  "Looking up {place}.": "Cerco {place}.",
+  "Outlining {place}.": "Traccio il contorno di {place}.",
+  "Searching the imagery catalog.": "Cerco nel catalogo immagini.",
+  "Loading the image.": "Carico l'immagine.",
+  "Searching OpenStreetMap for {place}.": "Cerco {place} su OpenStreetMap.",
+  "Searching OpenStreetMap.": "Cerco su OpenStreetMap.",
+  "Heading to {place}.": "Mi dirigo verso {place}.",
+  "Turning on {place}.": "Attivo {place}.",
+  "Loading aircraft there.": "Carico gli aerei della zona.",
+  "Picking the nearest aircraft.": "Scelgo l'aereo più vicino.",
+  "Switching to Google 3D.": "Passo a Google 3D.",
+  "Switching the map.": "Cambio la mappa.",
+  "Looking for imagery at {place}.": "Cerco immagini di {place}.",
+  "Still working on {place}.": "Sto ancora lavorando su {place}.",
+  "Still working on it.": "Sto ancora lavorando."
 }

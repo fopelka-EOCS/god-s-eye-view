@@ -5719,5 +5719,22 @@
   "Choose map files or pictures": "Choisir des fichiers de carte ou des images",
   "Only PNG, JPEG and WebP pictures can be added.": "Seules les images PNG, JPEG et WebP peuvent être ajoutées.",
   "That picture is too large: up to 16 megapixels and 8,192 pixels a side.": "Cette image est trop grande : 16 mégapixels et 8 192 pixels par côté au maximum.",
-  "This run took longer than {minutes} minutes and was stopped. Try again, or run it on a smaller area.": "Cette exécution a pris plus de {minutes} minutes et a été arrêtée. Réessayez, ou lancez-la sur une zone plus petite."
+  "This run took longer than {minutes} minutes and was stopped. Try again, or run it on a smaller area.": "Cette exécution a pris plus de {minutes} minutes et a été arrêtée. Réessayez, ou lancez-la sur une zone plus petite.",
+  "Finding {place} on the map.": "Je cherche {place} sur la carte.",
+  "Finding those places.": "Je cherche ces lieux.",
+  "Looking up {place}.": "Je consulte {place}.",
+  "Outlining {place}.": "Je trace le contour de {place}.",
+  "Searching the imagery catalog.": "Je parcours le catalogue d'images.",
+  "Loading the image.": "Je charge l'image.",
+  "Searching OpenStreetMap for {place}.": "Je cherche {place} dans OpenStreetMap.",
+  "Searching OpenStreetMap.": "Je cherche dans OpenStreetMap.",
+  "Heading to {place}.": "En route vers {place}.",
+  "Turning on {place}.": "J'active {place}.",
+  "Loading aircraft there.": "Je charge les avions de la zone.",
+  "Picking the nearest aircraft.": "Je choisis l'avion le plus proche.",
+  "Switching to Google 3D.": "Je passe à Google 3D.",
+  "Switching the map.": "Je change de carte.",
+  "Looking for imagery at {place}.": "Je cherche des images de {place}.",
+  "Still working on {place}.": "Je travaille encore sur {place}.",
+  "Still working on it.": "Je travaille encore dessus."
 }
