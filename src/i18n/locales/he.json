@@ -5719,5 +5719,7 @@
   "Choose map files or pictures": "בחירת קובצי מפה או תמונות",
   "Only PNG, JPEG and WebP pictures can be added.": "ניתן להוסיף רק תמונות PNG, JPEG ו-WebP.",
   "That picture is too large: up to 16 megapixels and 8,192 pixels a side.": "התמונה גדולה מדי: עד 16 מגה-פיקסל ו-8,192 פיקסלים לכל צד.",
-  "This run took longer than {minutes} minutes and was stopped. Try again, or run it on a smaller area.": "ההרצה נמשכה יותר מ-{minutes} דקות והופסקה. אפשר לנסות שוב, או להריץ על אזור קטן יותר."
+  "This run took longer than {minutes} minutes and was stopped. Try again, or run it on a smaller area.": "ההרצה נמשכה יותר מ-{minutes} דקות והופסקה. אפשר לנסות שוב, או להריץ על אזור קטן יותר.",
+  "Finland and the Baltic only. No free worldwide AIS feed exists.": "פינלנד והים הבלטי בלבד. אין פיד AIS עולמי חינמי.",
+  "feed settings rejected — {detail}": "הגדרות הפיד נדחו — {detail}"
 }

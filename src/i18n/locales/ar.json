@@ -6277,5 +6277,7 @@
   "Choose map files or pictures": "اختر ملفات خرائط أو صورًا",
   "Only PNG, JPEG and WebP pictures can be added.": "لا يمكن إضافة سوى صور PNG وJPEG وWebP.",
   "That picture is too large: up to 16 megapixels and 8,192 pixels a side.": "هذه الصورة كبيرة جدًا: الحد الأقصى 16 ميغابكسل و8192 بكسل لكل جانب.",
-  "This run took longer than {minutes} minutes and was stopped. Try again, or run it on a smaller area.": "استغرق هذا التشغيل أكثر من {minutes} دقيقة فتم إيقافه. حاول مرة أخرى، أو شغّله على منطقة أصغر."
+  "This run took longer than {minutes} minutes and was stopped. Try again, or run it on a smaller area.": "استغرق هذا التشغيل أكثر من {minutes} دقيقة فتم إيقافه. حاول مرة أخرى، أو شغّله على منطقة أصغر.",
+  "Finland and the Baltic only. No free worldwide AIS feed exists.": "فنلندا وبحر البلطيق فقط. لا يوجد مصدر AIS عالمي مجاني.",
+  "feed settings rejected — {detail}": "رُفضت إعدادات المصدر — {detail}"
 }

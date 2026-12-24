@@ -5905,5 +5905,7 @@
   "Choose map files or pictures": "Вибрати файли карт або знімки",
   "Only PNG, JPEG and WebP pictures can be added.": "Додати можна лише знімки PNG, JPEG і WebP.",
   "That picture is too large: up to 16 megapixels and 8,192 pixels a side.": "Знімок завеликий: не більше 16 мегапікселів і 8192 пікселів по стороні.",
-  "This run took longer than {minutes} minutes and was stopped. Try again, or run it on a smaller area.": "Запуск тривав понад {minutes} хв і був зупинений. Спробуйте ще раз або виберіть меншу область."
+  "This run took longer than {minutes} minutes and was stopped. Try again, or run it on a smaller area.": "Запуск тривав понад {minutes} хв і був зупинений. Спробуйте ще раз або виберіть меншу область.",
+  "Finland and the Baltic only. No free worldwide AIS feed exists.": "Лише Фінляндія та Балтика. Безкоштовного глобального потоку AIS не існує.",
+  "feed settings rejected — {detail}": "налаштування потоку відхилено — {detail}"
 }

@@ -5719,5 +5719,7 @@
   "Choose map files or pictures": "Elegir archivos de mapa o imágenes",
   "Only PNG, JPEG and WebP pictures can be added.": "Solo se pueden añadir imágenes PNG, JPEG y WebP.",
   "That picture is too large: up to 16 megapixels and 8,192 pixels a side.": "Esa imagen es demasiado grande: hasta 16 megapíxeles y 8192 píxeles por lado.",
-  "This run took longer than {minutes} minutes and was stopped. Try again, or run it on a smaller area.": "Esta ejecución tardó más de {minutes} minutos y se detuvo. Inténtalo de nuevo o ejecútala en un área más pequeña."
+  "This run took longer than {minutes} minutes and was stopped. Try again, or run it on a smaller area.": "Esta ejecución tardó más de {minutes} minutos y se detuvo. Inténtalo de nuevo o ejecútala en un área más pequeña.",
+  "Finland and the Baltic only. No free worldwide AIS feed exists.": "Solo Finlandia y el Báltico. No existe una fuente AIS mundial gratuita.",
+  "feed settings rejected — {detail}": "configuración de la fuente rechazada — {detail}"
 }

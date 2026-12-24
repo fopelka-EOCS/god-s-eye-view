@@ -5533,5 +5533,7 @@
   "Choose map files or pictures": "Välj kartfiler eller bilder",
   "Only PNG, JPEG and WebP pictures can be added.": "Endast PNG-, JPEG- och WebP-bilder kan läggas till.",
   "That picture is too large: up to 16 megapixels and 8,192 pixels a side.": "Bilden är för stor: högst 16 megapixel och 8 192 pixlar per sida.",
-  "This run took longer than {minutes} minutes and was stopped. Try again, or run it on a smaller area.": "Körningen tog längre än {minutes} minuter och stoppades. Försök igen, eller kör den på ett mindre område."
+  "This run took longer than {minutes} minutes and was stopped. Try again, or run it on a smaller area.": "Körningen tog längre än {minutes} minuter och stoppades. Försök igen, eller kör den på ett mindre område.",
+  "Finland and the Baltic only. No free worldwide AIS feed exists.": "Endast Finland och Östersjön. Det finns inget gratis globalt AIS-flöde.",
+  "feed settings rejected — {detail}": "flödets inställningar avvisades – {detail}"
 }
